@@ -5,14 +5,13 @@
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-> Personal portfolio website of **Aamir Nodhla** — Software Developer & Android Engineer based in Vadodara, Gujarat, India.
+> Personal portfolio website of **Aamir Nodhla**: Android and web developer, final-year MCA student at Sardar Patel University, based in Vadodara, Gujarat.
 
 ---
 
 ## 🌐 Live Demo
 
-> 💡 Host this on [GitHub Pages](https://pages.github.com/) for free!  
-> Once deployed, your site will be live at: `https://<your-username>.github.io/portfolio`
+**[Visit the live portfolio](https://noddy8.github.io/Portfolio/)**
 
 ---
 
@@ -30,20 +29,15 @@
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
-```
-portfolio/
-│
-├── index.html              # Main HTML — all sections
-│
-├── assets/
-│   ├── css/
-│   │   └── style.css       # All styles, variables, animations
-│   └── js/
-│       └── main.js         # Scroll reveal, nav highlight, interactions
-│
-└── README.md               # You're here!
+```text
+Portfolio/
+  index.html   # Portfolio sections and project details
+  style.css    # Design and responsive layout
+  main.js      # Navigation and interactions
+  README.md
+  LICENSE
 ```
 
 ---
@@ -80,7 +74,7 @@ Just open `index.html` in any browser. No build tools or server needed.
 
 ```bash
 # Clone the repo
-git clone https://github.com/Noddy8/portfolio.git
+git clone https://github.com/Noddy8/Portfolio.git
 
 # Open in browser
 open index.html   # macOS
@@ -93,7 +87,7 @@ start index.html  # Windows
 2. Go to **Settings → Pages**
 3. Under **Source**, select `main` branch → `/ (root)`
 4. Click **Save**
-5. Your site goes live at `https://Noddy8.github.io/portfolio` 🎉
+5. Your site goes live at `https://noddy8.github.io/Portfolio/` 🎉
 
 ### Option 3 — Deploy on Netlify (Free)
 
@@ -105,7 +99,7 @@ start index.html  # Windows
 
 ## 🎨 Customisation
 
-All design tokens are CSS variables in `assets/css/style.css`:
+All design tokens are CSS variables in `style.css`:
 
 ```css
 :root {
